@@ -1,5 +1,3 @@
-# SEO Strategy for SearchWorks
-
 ## Schema.org
 
 ## Robots.txt restrictions
