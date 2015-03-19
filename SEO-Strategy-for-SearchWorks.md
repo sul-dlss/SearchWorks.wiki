@@ -6,13 +6,13 @@
     * *Some of these may be top level mappings, but some things may get trickier like which names get identified as authors vs. maybe something else.*
 
 ## Sitemap XML
-We should provide a sitemap that includes the top-level pages of our site as well as all the individual items. We need to figure out how to accomplish this in a way that will allow us to always get newly added items in our sitemaps without having to query every document in the index.
+Provide a sitemap that includes the top-level pages of our site as well as all the individual items. We need to figure out how to accomplish this in a way that will allow us to always get newly added items in our sitemaps without having to query every document in the index.
 
 ## Robots.txt restrictions
 Once we have a reliable way of generating sitemaps we should modify robots.txt to restrict crawlers from indexing results pages. *Will this provide any value once we're using a sitemap?*
 
 ## Meta tags/<head> info (see [tophat](https://github.com/stve/tophat))
-* We could add a [search box](https://developers.google.com/structured-data/slsb-overview) directly in our Google Result.
-* Record pages could add basic metadata into meta tags.
-  * Could create [twitter image cards](https://dev.twitter.com/cards/types/photo) for any items with a known image.
+* Add a [search box](https://developers.google.com/structured-data/slsb-overview) directly in our Google Result.
+* Add basic metadata on Record pages.
+  * Create [twitter image cards](https://dev.twitter.com/cards/types/photo) for any items with a known image.
 
