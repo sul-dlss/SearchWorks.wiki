@@ -19,6 +19,13 @@ Once we have a reliable way of generating sitemaps we should modify robots.txt t
 ## GoogleScholar
 Google Scholar's [inclusion guidelines](https://scholar.google.com/intl/en/scholar/inclusion.html) may be relevant here. Does Google Scholar pick up items from university library catalogs? If not, make sure that individual record from at least for the digital repository / purl pages are harvested by GS for inclusion in Google Scholar. 
 
+## Metrics
+What metrics do we want to capture before / after any SEO changes to gauge whether or not they've worked? 
+* Google Webmaster count on pages crawled? 
+* Google Analytics count on referral / search traffic from Google ?
+* Google Scholar searches on the number of hits with a :stanford.edu domain?
+* other?
+
 ## See Also
 * [SW-996](https://jirasul.stanford.edu/jira/browse/SW-996)
 * [SW-866](https://jirasul.stanford.edu/jira/browse/SW-866)
