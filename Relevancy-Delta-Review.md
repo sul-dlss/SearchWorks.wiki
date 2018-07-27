@@ -15,7 +15,7 @@ The following only measures deltas in relevancy across Solr indices (normally, S
 ## Relevancy Delta Review
 
 1. When the changed resources (codebases, configs, solr indices, or other) are ready for review, changes should be deployed to the Searchworks Relevancy Delta review environments (currently, `sw-webapp-sandbox-e.stanford.edu` which points to `sw-relevancy` index on sw-solr, and `sw-webapp-sandbox-f.stanford.edu` which points to `searchworks-dev index` on sul-solr).
-2. If not already done as part of the dev process, run the `sw-solr-tests` suite on the new index to identify any changes to identified issues. 
+2. If not already done as part of the dev process, run the `sw_index_tests` suite on the new index to identify any changes to identified issues. 
 3. If not already done as part of the dev process, run the last month's top 1000 (or other subset of) queries through [SW Relevancy Delta Dashboard](https://sul-solr-tester.stanford.edu/) & identify any divergences that need to be accounted for (they may be improvements & should just be highlighted).
 3. The identified Searchworks Super Users should be emailed asking for a time-boxed (~2 days currently) review of the Searchworks Relevancy Delta review environments. If appropriate, the email should contain possible identified gotchas from the `sw-solr-tests` and the [SW Relevancy Delta Dashboard](https://sul-solr-tester.stanford.edu/) that the Super User Group should take into account or respond to.
 4. After gathering feedback, the project team should review for any possible blockers and plan how to address.
