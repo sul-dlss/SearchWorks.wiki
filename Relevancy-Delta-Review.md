@@ -12,7 +12,7 @@ To balance the need to keep Solr and index resources up to date & able to take o
 
 The following only measures deltas in relevancy across Solr indices (normally, SW Production Index and a proposed dev index), not the quality of relevancy in a given index. Deltas can be good or needed improvements, but still may need review before shipping.
 
-Currently, this only includes MARC data (and that should be noted in the super user group engagement done below). We hope to wrap in MODS data in a future sprint.
+Currently, this only includes MARC data (and that should be noted in the super user group engagement done below). We hope to wrap in MODS data within the ongoing Summer 2018 Searchworks Indexing & Performance work cycle.
 
 ## Relevancy Delta Review
 
