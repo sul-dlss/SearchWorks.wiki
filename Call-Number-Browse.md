@@ -5,7 +5,7 @@ The relevant call number, shelf-key, and reverse shelf-key are gathered from the
 Paging backward or forward through the result set effectively takes the page number and uses it to figure out how many terms are needed (starting from the original document) in order to render the browse page but only processes the number of terms needed to render the given browse page (which is why sometimes call number browse pages can have <=> 20 documents on a given page).
 
 ## Shelf-keys and Reverse Shelf-keys
-A simplified explanation for how our shelf-keys and reverse shelf-keys work (WRT fetching and sorting documents for a call number browse) is that if we have three documents
+A simplified explanation for how our shelf-keys and reverse shelf-keys work (WRT fetching and sorting documents for a call number browse) is that if we have three documents:
 ```
 id: 1
 call_number: AAA
@@ -25,6 +25,8 @@ shelfkey: ccc
 reverse_shelfkey: xxx
 ```
 Solr's terms component isn't able to tell us that `aaa` and `bbb` come **before** `ccc` but we are able to accomplish that using the reverse shelf-key (because `yyy` and `zzz` come **after** `xxx`).
+
+Note, this is a vast over-simplification of shelf-keys. There are a lot of transformations that go into generating the shelf-keys and reverse shelf-keys in order for the keys to sort in the expected call number order.
 
 ## Helpful resources
 * https://www.slideshare.net/LucidImagination/practical-search-with-solr-beyond-just-looking-it-up
