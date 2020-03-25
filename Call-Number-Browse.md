@@ -24,7 +24,7 @@ call_number: CCC
 shelfkey: ccc
 reverse_shelfkey: xxx
 ```
-Solr's terms component isn't able to tell us that `aaa` and `bbb` come before `ccc` but we are able to accomplish that using the reverse shelf-key (because `yyy` and `zzz` come after `xxx`).
+Solr's terms component isn't able to tell us that `aaa` and `bbb` come **before** `ccc` but we are able to accomplish that using the reverse shelf-key (because `yyy` and `zzz` come **after** `xxx`).
 
 ## Helpful resources
 * https://www.slideshare.net/LucidImagination/practical-search-with-solr-beyond-just-looking-it-up
