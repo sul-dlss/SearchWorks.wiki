@@ -13,6 +13,8 @@
   * Click the bookmark widget
   * Selections menu bar should contain a count of each collection
   * You can see the collections at https://searchworks.stanford.edu/selections
+  * You can Cite the list of documents
+  * You can export the list of documents
 
 * article search
   * does not allow empty search
@@ -23,6 +25,7 @@
 
 * Article item page
   * May handle fulltext_html (https://searchworks.stanford.edu/articles/ers__98402388)
+    * This can be collapsed/expanded
 
 * Catalog search
   * All fields
@@ -41,6 +44,8 @@
   * Access panels
   * Call number browse
   * Filmstrip
+  * You can Cite the document
+  * You can export the document
 
 * Check Availability
   * Shows request status and a link to requests
