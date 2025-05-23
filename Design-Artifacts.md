@@ -22,6 +22,11 @@
 	* Search for "physics"
 
 * article search results page
+  * e.g. https://searchworks.stanford.edu/articles?f%5Beds_search_limiters_facet%5D%5B%5D=Direct+access+to+full+text&search_field=search&q=frogs
+  * May have a research starter panel
+  * Has "Select all"
+  * Has mini-bento
+  * Has facets
 
 * Article item page
   * May handle fulltext_html (https://searchworks.stanford.edu/articles/ers__98402388)
@@ -31,12 +36,14 @@
   * All fields
   * Title
   * Author/Contributor
-  * Subject   * Series
+  * Subject 
+  * Series
 
 * Catalog search results page
-  * Normal view
-  * Gallery view
-  * Brief view
+  * Has various views (normal, gallery, brief)
+  * Has "Select all"
+  * Has mini-bento
+  * Has facets
 
 * Catalog item page
   * from MARC
