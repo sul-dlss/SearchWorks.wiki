@@ -47,6 +47,7 @@
   * Custom headers
     * Digital Collections - i.e. https://searchworks.stanford.edu/catalog?f%5Bcollection_type%5D%5B%5D=Digital+Collection
   * Image digital collection preview - i.e. https://searchworks.stanford.edu/?f%5Bcollection_type%5D%5B%5D=Digital+Collection&f%5Bformat_main_ssim%5D%5B%5D=Image&search_field=search&q=north+korean+poster
+  * Non-image digital collection preview - i.e. https://searchworks.stanford.edu/?f%5Bcollection_type%5D%5B%5D=Digital+Collection&search_field=search&q=Bracero+Oral+history+interviews
 
 * Catalog item page
   * from MARC
@@ -63,9 +64,10 @@
 
   * Call number browse
   * Filmstrip / "Image Digital Collection Preview" - https://searchworks.stanford.edu/view/13886995
-  * "Digital Collection preview" (non-image) 
+  * "Digital Collection preview" (non-image) - https://searchworks.stanford.edu/view/12265190
   * You can Cite the document
   * You can export the document
+  * Bookplate - i.e. https://searchworks.stanford.edu/view/12265190
 
 * Check Availability
   * Shows request status and a link to requests
