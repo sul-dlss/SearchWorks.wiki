@@ -49,7 +49,7 @@
   * from MARC
     * "Digital content"/"Purl Embed" - i.e.: https://searchworks.stanford.edu/view/10587669
   * from MODS
-    * "Digital content"/"Purl Embed" - i.e.: ???
+    * "Digital content"/"Purl Embed" - i.e.: https://searchworks.stanford.edu/view/nj140cs3237
     * "Digital content"/"Managed Purl" - i.e.: ???
   * Access panels
   * Call number browse
