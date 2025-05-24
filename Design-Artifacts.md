@@ -48,7 +48,8 @@
 * Catalog item page
   * from MARC
   * from MODS
-    * "Digital content"/"Managed Purl" - i.e.: https://searchworks.stanford.edu/view/10587669
+    * "Digital content"/"Purl Embed" - i.e.: https://searchworks.stanford.edu/view/10587669
+    * "Digital content"/"Managed Purl" - i.e.: ???
   * Access panels
   * Call number browse
   * Filmstrip
