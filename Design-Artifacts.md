@@ -44,6 +44,8 @@
   * Has "Select all"
   * Has mini-bento
   * Has facets
+  * Custom headers
+    * Digital Collections - i.e. https://searchworks.stanford.edu/catalog?f%5Bcollection_type%5D%5B%5D=Digital+Collection
 
 * Catalog item page
   * from MARC
@@ -55,6 +57,9 @@
     * Item belongs to a collection - i.e. https://searchworks.stanford.edu/view/nj140cs3237
     * Item is featured in an exhibit - i.e. https://searchworks.stanford.edu/view/nj140cs3237
     * Also listed in - i.e. https://searchworks.stanford.edu/view/nj140cs3237
+    * At the library
+      * Bound with - i.e. https://searchworks.stanford.edu/view/5488000
+
   * Call number browse
   * Filmstrip
   * You can Cite the document
@@ -84,3 +89,7 @@
   * In call number browse
   * in "selections" (bookmarks)
   * in filmstrips
+
+* Librarian view
+  * MODS - https://searchworks.stanford.edu/view/nj140cs3237
+  * MARC - 
