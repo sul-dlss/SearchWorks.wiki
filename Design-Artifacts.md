@@ -47,8 +47,9 @@
 
 * Catalog item page
   * from MARC
-  * from MODS
     * "Digital content"/"Purl Embed" - i.e.: https://searchworks.stanford.edu/view/10587669
+  * from MODS
+    * "Digital content"/"Purl Embed" - i.e.: ???
     * "Digital content"/"Managed Purl" - i.e.: ???
   * Access panels
   * Call number browse
