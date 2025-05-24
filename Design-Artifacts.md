@@ -46,6 +46,7 @@
   * Has facets
   * Custom headers
     * Digital Collections - i.e. https://searchworks.stanford.edu/catalog?f%5Bcollection_type%5D%5B%5D=Digital+Collection
+  * Image digital collection preview - i.e. https://searchworks.stanford.edu/?f%5Bcollection_type%5D%5B%5D=Digital+Collection&f%5Bformat_main_ssim%5D%5B%5D=Image&search_field=search&q=north+korean+poster
 
 * Catalog item page
   * from MARC
@@ -61,7 +62,8 @@
       * Bound with - i.e. https://searchworks.stanford.edu/view/5488000
 
   * Call number browse
-  * Filmstrip
+  * Filmstrip / "Image Digital Collection Preview" - https://searchworks.stanford.edu/view/13886995
+  * "Digital Collection preview" (non-image) 
   * You can Cite the document
   * You can export the document
 
