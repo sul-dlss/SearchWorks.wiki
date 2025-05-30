@@ -57,7 +57,8 @@
     * "Digital content"/"Managed Purl" - i.e.: ???
   * Access panels
     * Item belongs to a collection - i.e. https://searchworks.stanford.edu/view/nj140cs3237
-    * Item is featured in an exhibit - i.e. https://searchworks.stanford.edu/view/10357851
+    * Items from a collection is featured in an exhibit - i.e. https://searchworks.stanford.edu/view/10357851
+    * Item is featured in an exhibit - i.e. https://searchworks.stanford.edu/view/nj140cs3237
     * Also listed in - i.e. https://searchworks.stanford.edu/view/nj140cs3237
     * At the library
       * Bound with - i.e. https://searchworks.stanford.edu/view/5488000
