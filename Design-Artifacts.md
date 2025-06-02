@@ -54,7 +54,7 @@
     * "Digital content"/"Purl Embed" - i.e.: https://searchworks.stanford.edu/view/10587669
   * from MODS
     * "Digital content"/"Purl Embed" - i.e.: https://searchworks.stanford.edu/view/nj140cs3237
-    * "Digital content"/"Managed Purl" - i.e.: ???
+    * "Digital content"/"Managed Purl" - i.e.: https://searchworks.stanford.edu/view/8923346
   * Access panels
     * Item belongs to a collection - i.e. https://searchworks.stanford.edu/view/nj140cs3237
     * Items from a collection is featured in an exhibit - i.e. https://searchworks.stanford.edu/view/10357851
