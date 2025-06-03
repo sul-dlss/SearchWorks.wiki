@@ -62,6 +62,7 @@
     * Also listed in - i.e. https://searchworks.stanford.edu/view/nj140cs3237
     * At the library
       * Bound with - i.e. https://searchworks.stanford.edu/view/5488000
+    * Available online (SFX) - links to electronic resources - i.e. https://searchworks.stanford.edu/view/12137603
 
   * Call number browse
   * Filmstrip / "Image Digital Collection Preview" - https://searchworks.stanford.edu/view/13886995
@@ -99,4 +100,4 @@
   * MODS - https://searchworks.stanford.edu/view/nj140cs3237
   * MARC - 
 
-* SFX - links to electronic resources
+
