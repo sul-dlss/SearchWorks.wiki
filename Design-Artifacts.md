@@ -99,4 +99,4 @@
   * MODS - https://searchworks.stanford.edu/view/nj140cs3237
   * MARC - 
 
-* SFX
+* SFX - links to electronic resources
